@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "583327438196",
+    "project_id": "zoom-clone-a00ae",
+    "storage_bucket": "zoom-clone-a00ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583327438196:android:578cc9a1c27aec17bd0821",
+        "android_client_info": {
+          "package_name": "com.infosphere.zoom_clone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "583327438196-3spfoefijkg25tc2q9r1nhb4nro5q0jg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9m5c1ReGcqgniqpVK74V269La4qJShyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "583327438196-3spfoefijkg25tc2q9r1nhb4nro5q0jg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
